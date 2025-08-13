@@ -1,0 +1,4 @@
+sanic>=23.12
+uvloop
+httptools
+websockets
